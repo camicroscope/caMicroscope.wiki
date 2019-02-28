@@ -1,17 +1,11 @@
 ### OpenSeaDragon Keyboard Navigation:
 
-**[ w, up arrow ]** - move viewport up
-
+**[ w, up arrow ]** - move viewport up<br>
 **[ s, down arrow ]** - move viewport down
-
 **[ a, left arrow ]** - move viewport left
-
 **[ d, right arrow ]** - move viewport right
-
 **[ 0 ]** - zoom / move viewport home
-
 **[ - / _, shift+W, shift+up arrow ]** - zoom viewport out
-
 **[ = / +, shift+S, shift+down arrow ]** - zoom viewport in
 
 ### Camicroscope Keyboard Shortcuts:

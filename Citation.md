@@ -5,6 +5,6 @@
 **color-picker.js** -- https://github.com/tovic/color-picker [MIT]<br>
 **Sortable.js** -- https://github.com/SortableJS/Sortable [MIT]<br>
 **vanilla-dataTables.js** -- https://github.com/Mobius1/Vanilla-DataTables [MIT]<br>
-**ajv.js** -- https://github.com/epoberezkin/ajv[MIT]
+**ajv.js** -- https://github.com/epoberezkin/ajv [MIT]
 
 

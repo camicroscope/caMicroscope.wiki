@@ -1,4 +1,4 @@
-#Thanks for those creators.
+###Thanks for those creators.
 
 **simplify.js** -- http://mourner.github.io/simplify-js/ [BSD]<br>
 **pure-form.js** -- https://github.com/john-doherty/pure-form [MIT]<br>

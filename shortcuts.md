@@ -12,4 +12,5 @@
 
 **[ ctrl + a ]** - toggle Annotation<br>
 **[ ctrl + m ]** - toggle Magnifying Glass<br>
-**[ ctrl + r ]** - toggle Measurement Tool
+**[ ctrl + r ]** - toggle Measurement Tool<br>
+**[ ctrl + s ]** - toggle Side-by-side View

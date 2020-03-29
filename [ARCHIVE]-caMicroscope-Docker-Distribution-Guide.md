@@ -1,3 +1,6 @@
+# This page is severely out of date. Please see https://github.com/camicroscope/distro
+
+
 # Goal of this guide
 
 The goal of this guide is to be able to install all of caMicroscope componenets using docker containers. This guide will also guide you how to upload an image, its markups and see them in caMicroscope viewer. 
